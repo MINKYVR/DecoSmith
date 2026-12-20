@@ -1,0 +1,68 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "decosmith.decosmith",
+	"name": "DecoSmith",
+	"version": "v1.0.0",
+	"developer": "DecoSmith",
+	"description": "Select blocks, describe a look, and get real GD decoration. Can decorate a whole level.",
+	"tags": [
+		"editor",
+		"utility"
+	],
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	},
+	"dependencies": {
+		"geode.node-ids": ">=v1.0.0"
+	},
+	"settings": {
+		"low-detail": {
+			"type": "bool",
+			"default": true,
+			"name": "Low Detail support",
+			"description": "Marks the smallest details as High Detail, so players with Low Detail Mode get less lag."
+		},
+		"ai-title": {
+			"type": "title",
+			"name": "AI mode (optional)"
+		},
+		"provider": {
+			"type": "string",
+			"default": "Gemini",
+			"name": "AI service",
+			"description": "The free painter never uses this. <cy>Custom</c> works with anything that speaks the OpenAI format, such as OpenRouter or a local model.",
+			"one-of": [
+				"Gemini",
+				"ChatGPT",
+				"Claude",
+				"Custom"
+			]
+		},
+		"api-key": {
+			"type": "string",
+			"default": "",
+			"name": "API key",
+			"description": "Your own key from the AI service. It is stored on this device and only sent to that service. <cr>Never share it.</c>"
+		},
+		"model": {
+			"type": "string",
+			"default": "",
+			"name": "Model (optional)",
+			"description": "Leave empty for the built-in default, or type a model name from your AI service."
+		},
+		"custom-url": {
+			"type": "string",
+			"default": "",
+			"name": "Custom URL",
+			"description": "Only for Custom, for example https://openrouter.ai/api/v1/chat/completions"
+		}
+	}
+}
